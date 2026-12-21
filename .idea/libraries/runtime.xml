@@ -1,0 +1,14 @@
+<component name="libraryTable">
+  <library name="runtime">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/app/libs/runtime/androidx-annotation-1.8.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/app/libs/runtime/shizuku-shared-13.1.5.jar!/" />
+      <root url="jar://$PROJECT_DIR$/app/libs/runtime/shizuku-aidl-13.1.5.jar!/" />
+      <root url="jar://$PROJECT_DIR$/app/libs/runtime/shizuku-api-13.1.5.jar!/" />
+      <root url="jar://$PROJECT_DIR$/app/libs/runtime/hiddenapibypass-6.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/app/libs/runtime/shizuku-provider-13.1.5.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

@@ -1,0 +1,19 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<resources>
+    <string name="gpu_required">O iOS precisa de uma GPU capaz de renderizá-lo, mas a deste dispositivo não é. O conteúdo instalado será mantido.</string>
+    <string name="gpu_unsupported">A GPU não consegue renderizar o iOS: este dispositivo não é compatível.</string>
+    <string name="gpu_start_failed">Falha ao iniciar a renderização do iOS pela GPU. Os apps e dados instalados serão mantidos.</string>
+    <string name="gpu_check_failed">Não foi possível concluir a verificação da GPU. Tente verificar novamente.</string>
+    <string name="gpu_required_before">Versões anteriores renderizavam o iOS pelo processador sem perguntar. Agora você pode escolher isso no fim desta página. O conteúdo instalado será mantido.</string>
+    <string name="gpu_required_android">A renderização por hardware requer o Android 11 ou posterior: este dispositivo não é compatível.</string>
+    <string name="gpu_required_build">Esta versão do app não tem suporte à GPU.</string>
+    <string name="gpu_required_report">Para relatar a GPU deste dispositivo, copie os detalhes abaixo.</string>
+    <string name="gpu_cpu_anyway">Usar renderização pela CPU mesmo assim</string>
+    <string name="gpu_cpu_title">Usar renderização pela CPU?</string>
+    <string name="gpu_cpu_detail">A renderização pelo processador, em vez da GPU, causa travamentos e baixa taxa de quadros no iOS; algumas telas e apps também podem não ser renderizados corretamente.\n\nIsso é esperado, não é um erro: problemas de desempenho ou renderização neste dispositivo não serão investigados.</string>
+    <string name="gpu_cpu_confirm">Usar mesmo assim</string>
+    <string name="gpu_cpu_wait">Usar mesmo assim (%1$d)</string>
+    <string name="settings_cpu_rendering">Permitir alternativa pela CPU (não compatível)</string>
+    <string name="settings_cpu_rendering_detail">Se a renderização pela GPU não estiver disponível, o iOS poderá iniciar usando a CPU. A renderização pela CPU é lenta e pode causar problemas de exibição.</string>
+    <string name="settings_cpu_rendering_lighter">Quando a CPU renderiza a tela do iPhone, o iOS usa resolução 2× e ativa Reduzir Transparência. As alterações valem na próxima inicialização do iPhone.</string>
+</resources>

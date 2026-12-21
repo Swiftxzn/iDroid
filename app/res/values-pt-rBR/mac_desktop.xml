@@ -1,0 +1,126 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<resources>
+    <string name="settings_mac_mouse">Toque como mouse</string>
+    <string name="settings_mac_mouse_detail">No modo Toque como mouse, toque para clicar ou deslize para arrastar. Toque com dois dedos para clicar com o botão direito ou deslize-os para rolar. Mantenha pressionado o botão do ponteiro na barra de teclas para escolher um modo.</string>
+    <string name="mac_command_key">Command e atalhos do Mac</string>
+    <string name="mac_shortcut_undo">Desfazer</string>
+    <string name="mac_shortcut_redo">Refazer</string>
+    <string name="mac_shortcut_find">Buscar</string>
+    <string name="mac_shortcut_save">Salvar</string>
+    <string name="mac_shortcut_full_screen">Tela cheia</string>
+    <string name="mac_unicode_input">Digite usando o método de entrada do Android. Use temporariamente a Entrada hexadecimal Unicode no Mac.</string>
+    <string name="mac_unicode_unavailable">A entrada Unicode está indisponível. Inicie sessão no Mac e tente novamente.</string>
+    <string name="mac_unicode_modifier">Nada foi enviado. Solte as teclas modificadoras antes de digitar.</string>
+    <string name="mac_unicode_unsupported">Nada foi enviado. Este texto contém caracteres incompatíveis. Use a área de transferência para copiá-lo para o Mac.</string>
+    <string name="mac_unicode_retry">Texto não enviado. Aguarde o fim da digitação e tente novamente, com até 256 caracteres por vez.</string>
+    <string name="mac_desktop_title">Desktop em um computador</string>
+    <string name="mac_desktop_summary_off">Usar o macOS em tela cheia no computador via scrcpy ou tela externa</string>
+    <string name="mac_desktop_summary_on">Pronto · %1$s</string>
+    <string name="mac_desktop_summary_connected">Tela conectada · %1$s</string>
+
+    <string name="mac_desktop_status_heading">Verificação do ambiente</string>
+    <string name="mac_desktop_check_android">Android e entrada UHID</string>
+    <string name="mac_desktop_check_android_uhid">Android %1$s (API %2$d): tela virtual e mouse e teclado UHID compatíveis</string>
+    <string name="mac_desktop_check_android_mirror">Android %1$s (API %2$d): recomendado Espelhamento + UHID ou Tela externa (Android 15+ necessário para mouse UHID em tela virtual)</string>
+    <string name="mac_desktop_check_android_sdk">Android %1$s (API %2$d): tela virtual pelo SDK ou modo Tela externa (Android 11+ necessário para UHID e áudio)</string>
+    <string name="mac_desktop_check_android_mirror_sdk">Android %1$s (API %2$d): Espelhamento (SDK) ou modo Tela externa (Android 10+ necessário para tela virtual; Android 11+ para UHID e áudio)</string>
+    <string name="mac_desktop_check_dev">Opções do desenvolvedor</string>
+    <string name="mac_desktop_check_dev_on">Ativadas</string>
+    <string name="mac_desktop_check_dev_off">Desativadas: ative em Sobre o telefone (toque 7 vezes em Número da versão) para usar o ADB e o scrcpy</string>
+    <string name="mac_desktop_check_adb">Depuração USB</string>
+    <string name="mac_desktop_check_adb_on">Ativada</string>
+    <string name="mac_desktop_check_adb_off">Desativada: ative a depuração USB nas Opções do desenvolvedor para que o scrcpy se conecte ao computador</string>
+    <string name="mac_desktop_check_display">Tela externa</string>
+    <string name="mac_desktop_check_display_found">Conectada: %1$s</string>
+    <string name="mac_desktop_check_display_none">Nenhuma conectada — conecte um adaptador USB-C para HDMI/DP ou execute o scrcpy no computador</string>
+
+    <string name="mac_desktop_setup_heading">Configuração do computador (scrcpy)</string>
+    <string name="mac_desktop_setup_body">Instale o scrcpy (recomendamos a versão 3.3 ou posterior) e o ADB no computador; depois, conecte o telefone por USB ou ADB sem fio. Ative Desktop em um computador ou toque em Iniciar antes de executar um comando com resolução personalizada. Escolha o sistema operacional do computador no canto superior direito da caixa de comando:</string>
+    <string name="mac_desktop_setup_install_label">Instalar o scrcpy</string>
+    <string name="mac_desktop_setup_linux_note">Se sua distribuição Linux incluir uma versão antiga do scrcpy (&lt; 3.3), baixe a versão mais recente no GitHub.</string>
+    <string name="mac_desktop_setup_releases">Abrir versões do scrcpy</string>
+    <string name="mac_desktop_setup_done">Instalei o scrcpy</string>
+    <string name="mac_desktop_setup_reopen">Guia de configuração do computador</string>
+    <string name="mac_desktop_setup_reopen_detail">Instruções de instalação do scrcpy e configuração do ADB (toque para ver novamente)</string>
+
+    <string name="mac_desktop_launch_heading">Inicialização e comando</string>
+    <string name="mac_desktop_launch_cmd_label">Comando de inicialização</string>
+    <string name="mac_desktop_launch_tip_macos">Usa Option direito como tecla de atalho do próprio scrcpy para que Cmd, Ctrl e Option esquerdo sejam enviados ao macOS. Se o scrcpy detectar vários dispositivos ADB (por exemplo, USB e sem fio), adicione -d (USB) ou -e (sem fio).</string>
+    <string name="mac_desktop_launch_tip_pc">Usa Ctrl direito como tecla de atalho do próprio scrcpy para que Ctrl, Alt e Super/Win sejam enviados ao macOS. Se o scrcpy detectar vários dispositivos ADB (por exemplo, USB e sem fio), adicione -d (USB) ou -e (sem fio).</string>
+    <string name="mac_desktop_launch_external_note">Conecte o monitor USB-C HDMI/DP ou ative o DeX/modo desktop e toque em Iniciar. O macOS mudará automaticamente para a tela externa, e a tela do telefone funcionará como trackpad.</string>
+    <string name="mac_desktop_copy">Copiar</string>
+    <string name="mac_desktop_copied">Copiado</string>
+    <string name="mac_desktop_share">Compartilhar</string>
+    <string name="mac_desktop_share_title">Compartilhar comando do scrcpy</string>
+    <string name="mac_desktop_start">Iniciar</string>
+    <string name="mac_desktop_restarting">Reiniciando o macOS…</string>
+
+    <string name="mac_desktop_options_heading">Tela e entrada</string>
+    <string name="mac_desktop_enable">Ativar Desktop em um computador</string>
+    <string name="mac_desktop_enable_on">Usa a resolução e as preferências de entrada abaixo ao iniciar o macOS</string>
+    <string name="mac_desktop_enable_off">Desativado: usa a geometria padrão da tela ou da tela externa</string>
+    <string name="mac_desktop_resolution">Resolução e proporção</string>
+    <string name="mac_desktop_resolution_auto_detail">Automática · corresponde à tela de destino (%1$s)</string>
+    <string name="mac_desktop_resolution_custom_detail">Personalizada · %1$s</string>
+    <string name="mac_desktop_custom_title">Resolução personalizada</string>
+    <string name="mac_desktop_custom_hint">Pixels na orientação paisagem (largura 640–3840, altura 480–2560, arredondadas para valores pares)</string>
+    <string name="mac_desktop_custom_width">Largura (px)</string>
+    <string name="mac_desktop_custom_height">Altura (px)</string>
+
+    <string name="mac_desktop_mode">Modo de conexão</string>
+    <string name="mac_desktop_mode_virtual_uhid">Tela virtual + UHID</string>
+    <string name="mac_desktop_mode_virtual_uhid_desc">Janela do computador em tela cheia, com proporção exata e mouse e teclado UHID de hardware (Android 15+)</string>
+    <string name="mac_desktop_mode_mirror_uhid">Espelhamento + UHID</string>
+    <string name="mac_desktop_mode_mirror_uhid_desc">Mouse e teclado UHID completos no Android 11–14 (desliga a tela do telefone)</string>
+    <string name="mac_desktop_mode_virtual_sdk">Tela virtual (SDK)</string>
+    <string name="mac_desktop_mode_virtual_sdk_desc">Janela virtual do computador com mouse e teclado pelo SDK (Android 10–14)</string>
+    <string name="mac_desktop_mode_mirror_sdk">Espelhamento (SDK)</string>
+    <string name="mac_desktop_mode_mirror_sdk_desc">Espelhamento de tela compatível com entrada pelo SDK no Android 8.0–9</string>
+    <string name="mac_desktop_mode_external">Tela externa/DeX</string>
+    <string name="mac_desktop_mode_external_desc">USB-C HDMI/DP direto, DeX ou tela desktop do desenvolvedor, sem scrcpy</string>
+
+    <string name="mac_desktop_video_codec">Codec de vídeo</string>
+    <string name="mac_desktop_video_codec_h265">H.265 (HEVC)</string>
+    <string name="mac_desktop_video_codec_h265_desc">Maior eficiência de compressão para texto e gradientes mais nítidos (recomendado quando compatível)</string>
+    <string name="mac_desktop_video_codec_h264">H.264 (AVC)</string>
+    <string name="mac_desktop_video_codec_h264_desc">Maior compatibilidade com codificadores em dispositivos antigos</string>
+    <string name="mac_desktop_video_codec_av1">AV1</string>
+    <string name="mac_desktop_video_codec_av1_desc">Maior eficiência de compressão em dispositivos com codificador AV1 de hardware</string>
+
+    <string name="mac_desktop_video_bitrate">Taxa de bits do vídeo</string>
+    <string name="mac_desktop_video_bitrate_24">24 Mbps</string>
+    <string name="mac_desktop_video_bitrate_24_desc">Menor uso de banda — ideal para ADB sem fio</string>
+    <string name="mac_desktop_video_bitrate_40">40 Mbps</string>
+    <string name="mac_desktop_video_bitrate_40_desc">Equilíbrio entre detalhes e nitidez das cores (recomendado)</string>
+    <string name="mac_desktop_video_bitrate_60">60 Mbps</string>
+    <string name="mac_desktop_video_bitrate_60_desc">Alta qualidade para QHD/WQXGA por USB</string>
+    <string name="mac_desktop_video_bitrate_80">80 Mbps</string>
+    <string name="mac_desktop_video_bitrate_80_desc">Máxima fidelidade por USB</string>
+
+    <string name="mac_desktop_full_range_color">Cores BT.709 em faixa completa</string>
+    <string name="mac_desktop_full_range_color_on">Solicita saída BT.709 completa de 0 a 255 para reduzir cores esmaecidas (color-range=1, color-standard=1)</string>
+    <string name="mac_desktop_full_range_color_off">Usa a faixa de cores e a matriz padrão do codificador</string>
+
+    <string name="mac_desktop_swap_alt_cmd">Trocar Alt ↔ Cmd</string>
+    <string name="mac_desktop_swap_alt_cmd_on">Alt funciona como Command (⌘) e Meta/Win como Option (⌥) — útil em teclados Windows/Linux</string>
+    <string name="mac_desktop_swap_alt_cmd_off">Mapeamento padrão: Alt → Option (⌥), Meta/Win/Cmd → Command (⌘)</string>
+    <string name="mac_desktop_natural_scroll">Rolagem natural</string>
+    <string name="mac_desktop_natural_scroll_on">A direção da rolagem acompanha o movimento dos dedos no trackpad</string>
+    <string name="mac_desktop_natural_scroll_off">Direção padrão da roda do mouse de computador</string>
+    <string name="mac_desktop_hide_overlay">Ocultar botão do teclado na tela</string>
+    <string name="mac_desktop_hide_overlay_on">Oculta o botão flutuante ⌨ quando há um teclado físico conectado</string>
+    <string name="mac_desktop_hide_overlay_off">Mantém na tela o botão flutuante ⌨ quando ativado em Configurações</string>
+    <string name="mac_desktop_forward_audio">Encaminhar áudio para o computador</string>
+    <string name="mac_desktop_forward_audio_on">Transmite o som do macOS pelo scrcpy para os alto-falantes do computador</string>
+    <string name="mac_desktop_forward_audio_off">Mantém o som no telefone (--no-audio)</string>
+    <string name="mac_desktop_turn_screen_off">Apagar a tela do telefone</string>
+    <string name="mac_desktop_turn_screen_off_on">Apaga a tela do telefone durante o espelhamento (--turn-screen-off)</string>
+    <string name="mac_desktop_turn_screen_off_off">Mantém a tela do telefone ligada durante o espelhamento</string>
+    <string name="mac_desktop_footer">A resolução e a proporção são aplicadas quando o macOS inicia ou reinicia.</string>
+
+    <string name="mac_desktop_restart_title">Reiniciar o macOS em %1$s?</string>
+    <string name="mac_desktop_restart_body">O macOS está em execução em %1$s. Reiniciá-lo agora para aplicar a nova resolução e proporção?</string>
+    <string name="mac_desktop_restart_body_unknown">O macOS já está em execução desde uma sessão anterior. Reiniciá-lo agora para aplicar %1$s?</string>
+    <string name="mac_desktop_restart_now">Reiniciar e iniciar</string>
+    <string name="mac_desktop_open_without_restart">Abrir sessão atual</string>
+</resources>
